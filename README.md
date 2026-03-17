@@ -168,7 +168,7 @@ Each customer gets a score of **1–5** for each metric. Scores are combined to 
 ## 📊 Dashboard Preview
 
 ### RFM Customer Segmentation Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](https://github.com/PrabinPokhrel/Customer-Segmentation-RFM-Analysis/blob/main/rfm_project/Screenshots/dashboard.png)
 
 ---
 
