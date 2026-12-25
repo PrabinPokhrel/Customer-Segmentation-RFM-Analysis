@@ -1,4 +1,4 @@
-# 🛍️ Customer Segmentation — RFM Analysis
+# 🛍️ Customer Segmentation - RFM Analysis
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat&logo=python)
 ![Power BI](https://img.shields.io/badge/PowerBI-Dashboard-yellow?style=flat&logo=powerbi)
