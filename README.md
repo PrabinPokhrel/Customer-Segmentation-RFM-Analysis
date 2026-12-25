@@ -95,20 +95,20 @@ Each customer gets a score of **1–5** for each metric. Scores are combined to 
 
 ## 🔄 Analysis Steps
 
-### Step 1 — Data Cleaning
+### Step 1 - Data Cleaning
 - Removed 135,080 rows with missing CustomerID
 - Removed cancelled orders (InvoiceNo starting with C)
 - Removed negative quantities and zero prices
 - Created TotalPrice = Quantity × UnitPrice
 - Result: **397,884 clean transactions**
 
-### Step 2 — RFM Calculation
+### Step 2 - RFM Calculation
 - Snapshot date set to 1 day after last transaction
 - Calculated Recency, Frequency, Monetary per customer
 - Scored each metric 1–5 using quintiles
 - Combined into RFM Score (3 = lowest, 15 = highest)
 
-### Step 3 — Segmentation Rules
+### Step 3 - Segmentation Rules
 
 | Segment | Rule |
 |---|---|
