@@ -85,9 +85,9 @@ rfm_project/
 
 | Letter | Meaning | Question |
 |---|---|---|
-| **R** — Recency | Days since last purchase | How recently did they buy? |
-| **F** — Frequency | Number of orders | How often do they buy? |
-| **M** — Monetary | Total amount spent | How much have they spent? |
+| **R** - Recency | Days since last purchase | How recently did they buy? |
+| **F** - Frequency | Number of orders | How often do they buy? |
+| **M** - Monetary | Total amount spent | How much have they spent? |
 
 Each customer gets a score of **1–5** for each metric. Scores are combined to place customers into segments.
 
